@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>銀河形成の物語</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="canvas-container">
+        <canvas id="cosmosCanvas"></canvas>
+    </div>
+
+    <div id="ui-layer">
+        <div class="content-box">
+            <h1 id="step-title">タイトル</h1>
+            <p id="step-description">説明文がここに入ります。</p>
+            <div class="controls">
+                <button id="prev-btn" disabled>前へ</button>
+                <div class="progress-dots" id="dots-container"></div>
+                <button id="next-btn">次へ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

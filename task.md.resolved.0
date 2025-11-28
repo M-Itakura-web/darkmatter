@@ -1,0 +1,16 @@
+# Cosmic Evolution Infographic Web App
+
+- [ ] Planning
+    - [ ] Create implementation plan <!-- id: 0 -->
+    - [ ] Design visualization steps <!-- id: 1 -->
+- [ ] Implementation
+    - [ ] Setup project structure (HTML/CSS/JS) <!-- id: 2 -->
+    - [ ] Implement Step 1: Quantum Fluctuations <!-- id: 3 -->
+    - [ ] Implement Step 2: Density Fluctuations <!-- id: 4 -->
+    - [ ] Implement Step 3: Dark Matter Halos <!-- id: 5 -->
+    - [ ] Implement Step 4: Baryon Inflow <!-- id: 6 -->
+    - [ ] Implement Step 5: Galaxy Formation <!-- id: 7 -->
+    - [ ] Add Japanese explanatory text <!-- id: 8 -->
+- [ ] Verification
+    - [ ] Verify visual transitions <!-- id: 9 -->
+    - [ ] Verify text correctness <!-- id: 10 -->
